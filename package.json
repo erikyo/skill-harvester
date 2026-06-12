@@ -1,10 +1,25 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "skill-harvester",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "AI-powered documentation → SKILL.md generator using Ollama",
+  "type": "module",
+  "bin": {
+    "skill-harvester": "./skill-harvester.js",
+    "rule-harvester": "./rule-harvester.js"
   },
-  "private": true
+  "scripts": {
+    "start": "node index.js",
+    "lint": "npx @biomejs/biome check --write ."
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cheerio": "^1.2.0",
+    "inquirer": "^9.3.8",
+    "node-fetch": "^3.3.2",
+    "ollama": "^0.6.3",
+    "ora": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
