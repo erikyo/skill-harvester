@@ -1,7 +1,6 @@
 # IntelliJ project files
 .idea
-*.iml
-out
-gen
 
+# Node modules and generated files
+lib
 node_modules
